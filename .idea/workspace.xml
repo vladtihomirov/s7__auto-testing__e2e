@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d966d5a6-086d-4d9a-a522-b1ef5dd6844d" name="Changes" comment="fix: Fixed flacky tests">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/base/base.fixture.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/base/base.fixture.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/select-menu/select-menu.po.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/select-menu/select-menu.po.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:vladtihomirov/s7__auto-testing__e2e.git",
+    "accountId": "0432c901-5525-49da-aed4-4fef567c59db"
+  }
+}]]></component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "git-widget-placeholder": "main",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "npm.test.executor": "Run",
+    "ts.external.directory.path": "C:\\Users\\Vlad\\demoqa-playwright-bdd\\node_modules\\typescript\\lib"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task id="LOCAL-00001" summary="fix: Fixed flacky tests">
+      <option name="closed" value="true" />
+      <created>1766004519225</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1766004519225</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="fix: Fixed flacky tests" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix: Fixed flacky tests" />
+  </component>
+</project>
